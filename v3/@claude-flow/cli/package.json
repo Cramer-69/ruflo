@@ -114,10 +114,10 @@
     "inquirer": "^9.2.0",
     "semver": "7.7.3",
     "sql.js": "^1.13.0",
-    "toml": "^3.0.0",
-    "ws": "^8.21.0",
+    "toml": "^5.0.1",
+    "ws": "^8.23.0",
     "yaml": "^2.8.0",
-    "zod": "^3.22.0"
+    "zod": "^4.6.6"
   },
   "optionalDependencies": {
     "@agntcy/slim-bindings": "2.0.0-alpha.5",
